@@ -10,7 +10,7 @@ class Solution:
                 if count > maximum:
                     maximum = count
 
-            elif num==0:
+            else:
                 count = 0
 
         return maximum
